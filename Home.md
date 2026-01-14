@@ -8,6 +8,7 @@ GitHub omogoča predlaganje in pregled sprememb preko Issues in Pull Requestov.
 
 * BAI06.02 – Upravljanje nujnih sprememb
 _Delna podprtost_
+
 Nujne spremembe je možno označiti z oznakami in obravnavati v ločenih vejah.
 
 * BAI06.03 – Sledenje spremembam
